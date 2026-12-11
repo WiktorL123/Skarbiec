@@ -14,7 +14,7 @@ Backlog jest podzielony na **Milestone → Epic → Story/rezultat → Task**. K
 
 ### Milestone A — Fundament
 
-- [A01 — Konfiguracja aplikacji](backlog/milestone-a-foundation/epic-a01/EPIC.md) (3 tasków)
+- [A01 — Konfiguracja aplikacji](backlog/milestone-a-foundation/epic-a01/EPIC.md) (4 taski: 2 Done, 1 Review, 1 Backlog)
 - [A02 — Fundament SQLite i modeli](backlog/milestone-a-foundation/epic-a02/EPIC.md) (5 tasków)
 - [A03 — Komponenty interfejsu](backlog/milestone-a-foundation/epic-a03/EPIC.md) (3 tasków)
 
