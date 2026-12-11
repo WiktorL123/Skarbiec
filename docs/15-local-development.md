@@ -3,6 +3,7 @@
 ## Środowisko
 
 - Node.js 24 i npm 11 (środowisko implementacji: Node 24.19.0, npm 11.17.0).
+- Repo przypina te wersje przez `.nvmrc`, `packageManager` i `engines` w `package.json`.
 - Expo SDK 58, Expo Router, TypeScript, NativeWind 4 i Tailwind 3.
 - iPhone z Expo Go obsługującym SDK 58; urządzenie użytkownika: iOS 27.2.1.
 - Windows uruchamia Metro; symulator iOS wymaga macOS i Xcode.
@@ -15,6 +16,8 @@ W katalogu głównym repozytorium:
 npm ci
 npm start
 ```
+
+W środowisku z NVM przed instalacją użyj `nvm use`; komenda odczyta Node 24.19.0 z `.nvmrc`. Npm 11.17.0 jest przypięte w `package.json`.
 
 Na Windows z polityką blokującą skrypty PowerShell użyj `npm.cmd` zamiast `npm`.
 Komputer i iPhone powinny być w tej samej sieci lokalnej. Zeskanuj kod QR
